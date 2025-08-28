@@ -1,0 +1,28 @@
+# 改行コード変換ツール（GUI版）の依存関係
+# 
+# 注意: tkinter は通常 Python に標準で含まれているため、
+# 追加のインストールは不要です。
+#
+# もし tkinter が利用できない場合は、以下をお試しください：
+# 
+# Ubuntu/Debian:
+#   sudo apt-get install python3-tk
+#
+# CentOS/RHEL/Fedora:
+#   sudo yum install tkinter
+#   または
+#   sudo dnf install python3-tkinter
+#
+# macOS (Homebrew):
+#   brew install python-tk
+#
+# Windows:
+#   通常は Python インストール時に含まれています
+
+# 現在このプロジェクトでは外部依存関係はありません
+# tkinter (標準ライブラリ)
+# threading (標準ライブラリ)
+# datetime (標準ライブラリ)
+# os (標準ライブラリ)
+# shutil (標準ライブラリ)
+# pathlib (標準ライブラリ)
